@@ -1,0 +1,41 @@
+name: Renovate Bot
+
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  
+  workflow_dispatch:
+    inputs:
+      log_level:
+        description: "Renovate log level"
+        required: false
+        default: "info"
+        type: choice
+        options:
+          - info
+          - debug
+      ignore_schedule:
+        description: "If this is true, open PRs immediately"
+        required: false
+        default: true
+        type: boolean
+
+jobs:
+  renovate:
+    name: Run Renovate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Renovate this
+        uses: renovatebot/github-action@v48.0.1
+        with:
+          configurationFile: renovate.json
+          token: ${{ secrets.SKIBIDI_TOKEN }}
+          env-regex: "^(RENOVATE_|LOG_LEVEL)"
+        env:
+          LOG_LEVEL: ${{ github.event.inputs.log_level || 'info' }}
+          RENOVATE_REPOSITORIES: ${{ github.repository }}
+          RENOVATE_FORCE: ${{ github.event.inputs.ignore_schedule == 'true' && '{"schedule":null}' || '{}'}}
