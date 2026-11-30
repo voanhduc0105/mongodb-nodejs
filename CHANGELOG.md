@@ -1,3 +1,12 @@
+## [1.0.1](https://github.com/voanhduc0105/mongodb-nodejs/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* fix a small bug ([b5422ea](https://github.com/voanhduc0105/mongodb-nodejs/commit/b5422eadd42665bf60dca992d66f8832ef717e98))
+* relavent minor patch ([481631a](https://github.com/voanhduc0105/mongodb-nodejs/commit/481631aa99a5e83f37ddb467b3a7735020cb1646))
+* relavent minor patch ([2a63475](https://github.com/voanhduc0105/mongodb-nodejs/commit/2a63475dc30f1f21a1a25e5849abc2b930dd2b8c))
+
 # 1.0.0 (2026-11-30)
 
 
