@@ -1,3 +1,13 @@
+# [1.1.0](https://github.com/voanhduc0105/mongodb-nodejs/compare/v1.0.1...v1.1.0) (2026-11-30)
+
+
+### Features
+
+* hello ([0f0089c](https://github.com/voanhduc0105/mongodb-nodejs/commit/0f0089cbd628b4188380a9df2d98e90cb608ad1e))
+* my bad its 1.1.0 ([cd32a4f](https://github.com/voanhduc0105/mongodb-nodejs/commit/cd32a4f5e7768b7d9c017f521f1550e20c858950))
+* should say 1.1.1 mayhaps ([3a95f46](https://github.com/voanhduc0105/mongodb-nodejs/commit/3a95f46285248d63caf63936df5f37fac61c8e96))
+* this is a feature update ([27c61e9](https://github.com/voanhduc0105/mongodb-nodejs/commit/27c61e9778383d05a5c13b36673d8a5b9e8f33de))
+
 ## [1.0.1](https://github.com/voanhduc0105/mongodb-nodejs/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 
